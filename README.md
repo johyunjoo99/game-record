@@ -36,4 +36,5 @@ npm run dev
 
 ## 문서
 
+- [기획 일지](./docs/planning-log.md)
 - [개발 일지](./docs/devlog.md)
